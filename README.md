@@ -1,6 +1,6 @@
 # flutter_expanded_tile
 
-An Expansion tile similar to the list tile supports leading widget,and programatic control with content expansion animation.
+An expansion tile similar to the list tile, with a leading widget, programmatic control, and content expansion animation.
 
 ## Getting Started
 
